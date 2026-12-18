@@ -4,7 +4,7 @@ Tableau de bord de pilotage d'une banque de détail régionale fictive (Occitani
 
 > Les données sont **simulées** : elles ne concernent aucune banque ni aucun client réel.
 
-![Vue d'ensemble](captures/1_vue_ensemble.png)
+![Vue d'ensemble](vue_ensemble.png)
 
 ---
 
@@ -77,12 +77,12 @@ Indicateurs clés, évolution mensuelle des dépenses et des revenus, dépenses 
 ### 2. Crédits
 Encours par type de prêt, taux d'impayés par agence, montants octroyés par année, répartition des prêts par statut.
 
-![Crédits](captures/2_credits.png)
+![Crédits](2_credits.png)
 
 ### 3. Clients et agences
 Revenu moyen par profession, clients par segment, portefeuille par conseiller avec une mise en forme conditionnelle sur le taux d'impayés.
 
-![Clients et agences](captures/3_clients_agences.png)
+![Clients et agences](3_clients_agences.png)
 
 ## Principaux enseignements
 
@@ -95,10 +95,10 @@ Revenu moyen par profession, clients par segment, portefeuille par conseiller av
 ## Contenu du dépôt
 
 ```
-├── Banque_Dashboard.pbix      # Rapport Power BI
-├── Banque_Dashboard.pdf       # Export PDF du rapport
-├── Theme_Banque_Sombre_Vert.json
-├── captures/                  # Captures d'écran des 3 pages
+├── Banque_Dashboard.pbix                         # Rapport Power BI
+├── Banque_Dashboard.pdf                          # Export PDF du rapport
+├── Theme_Banque_Sombre_Vert_GrandesPolices.json  # Thème de couleurs
+├── vue_ensemble.png, 2_credits.png, 3_clients_agences.png  # Captures
 └── README.md
 ```
 
